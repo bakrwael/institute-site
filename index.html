@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  index.html — الصفحة الوحيدة في الموقع (SPA).
+  فيها الهيكل الثابت (Header/Footer)، أما محتوى <main> فيرسمه الراوتر حسب الرابط (#/news ...).
+  Prototype للتقديم فقط: كل البيانات وهمية.
+-->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>معهد القاهرة العالي للهندسة وعلوم الحاسب والإدارة (CHI)</title>
+  <!-- الاستثناء الوحيد المسموح: خط Cairo، وله خطوط بديلة في style.css إن لم يتوفر الإنترنت -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" id="brandMark" aria-hidden="true"></span>
+        <span class="brand-name" id="brandName"></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="القائمة الرئيسية"></nav>
+      <div class="auth-area" id="authArea">
+        <a class="btn btn-sm btn-ghost" href="#/login">تسجيل الدخول</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer" id="footer"></footer>
+
+  <!-- ترتيب التحميل ثابت: كل ملف يعتمد على ما قبله (data ← db ← api ← ui ← auth ← pages ← pages2 ← courses ← router ← dashboard ← main) -->
+  <script src="js/data.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/pages2.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

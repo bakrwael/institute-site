@@ -1,0 +1,15 @@
+/*
+  courses.css — تنسيقات صفحة تسجيل المواد فقط. تعتمد على متغيرات style.css.
+*/
+.badge-extra { background: #EDE9FE; color: #5B21B6; }
+.hours-card p { margin-bottom: var(--sp-2); }
+.hours-text { font-size: var(--fs-lg); }
+.hours-text strong { color: var(--c-primary); }
+.hours-bar { width: 100%; height: .9rem; accent-color: var(--c-accent); }
+.group-title { font-size: var(--fs-base); margin-top: var(--sp-4); }
+
+/* قائمة المواد المسجلة في الصفحة الرئيسية */
+.today li b { color: var(--c-accent-dark); }
+
+/* الطالب لا يرى رابط الجداول في التذييل */
+body[data-role="student"] .site-footer a[href="#/timetables"] { display: none; }
